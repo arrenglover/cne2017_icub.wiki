@@ -2,8 +2,8 @@ The neuromorphic iCub humanoid robot has the ability to move its eyes, head, nec
 
 The system overview includes the iCub YARP environment, which also can connect to the SpiNNaker boards for processing:
 
-Stereo ATIS cameras ---> Event-based Object Detection ---> Disparity & Depth Calculation ---> Arm Movement
-
+Stereo ATIS cameras -> Event-based Object Detection -> Disparity & Depth Calculation -> Arm Movement
+![iCub in a virtual reality world](https://www.dropbox.com/s/czmmolrmj0wustk/2017-04-29%2015.40.03.jpg?raw=1)
 The following sub-projects have been defined:
 
 ## Project Pipeline:
