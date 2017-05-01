@@ -17,7 +17,7 @@ Basic modules, or similar modules, exist to enable a basic system to be "quickly
 
 **Results:** the vArmTracing module was created and tested on the icub simulator and real robot. The module allows any AER input representing the location of the target and controls the arm to move to that position. Mono camera was used assuming the target is a fixed distance from the cameras. The particle filter ball tracking is used as a baseline to provide a target.
 
-VIDEO
+[VIDEO](https://goo.gl/photos/rAafMnVnEXvR4Yr39)
 
 * TODO: add a stereo input to the module to compute depth correctly.
 * TODO: add a measurement of the error between target and arm location.
