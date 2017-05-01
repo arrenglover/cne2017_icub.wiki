@@ -30,7 +30,7 @@ A gabor-filter approach to attention that runs on SpiNNaker has been made by Dan
 
 **Results:** the SpiNNaker attention module replaced the ball tracking module, integrating into the project pipeline without further modification. The filter was tuned to a 'vertical' stimulus allowing the robot to track a non-ball object. The SpiNNaker requires some 'energy integration' and the output of the target position is sporadic.
 
-VIDEO
+[VIDEO](https://goo.gl/photos/PecauA89oQZkH7SG9)
 
 * TODO: a more consistent position signal
 * TODO: testing with various object types
@@ -45,7 +45,7 @@ Learning to detect a ball in a neural network requires lots of data. To increase
 
 ![iCub in a virtual reality world](https://lh3.googleusercontent.com/kNgJoX5NuyB9kd1PbDEIZW6ghx-T9k9BSeSbioZDwLzFvHp-55oSWNJFgcI-UbKJ3BlztxJ-sPHZN1lHk-zCXwF1T7rRqWYVvVUV0An5JcfzaKo2Vn5ia_nWnqhx4AM0wayCrw)
 
-VIDEO
+[VIDEO](https://goo.gl/photos/2BnW9VWSxJ6rnJLn9)
 
 * TODO: produce a variety of videos with different objects and motions, recorded the ATIS output.
 * TODO: use the data with the NN learning algorithms and chips.
