@@ -3,7 +3,10 @@ The neuromorphic iCub humanoid robot has the ability to move its eyes, head, nec
 The system overview includes the iCub YARP environment, which also can connect to the SpiNNaker boards for processing:
 
 Stereo ATIS cameras -> Event-based Object Detection -> Disparity & Depth Calculation -> Arm Movement
-![iCub in a virtual reality world](https://goo.gl/photos/NALev1AAAfPyH5727h)
+
+![Project Overview](https://lh3.googleusercontent.com/QySG_VzGpNtGEjIKDrFeBvZBDlc53PbiEue9QT2LfBKLKOCv3FUjiEPJmZSaYLkg9Z4IF9L_HFicQ_f3lz_oumH9SsYmJZemrnQRRgm56wiVNMB9i1lIdRmPDeIPkeEfX7M5qQ)
+
+
 The following sub-projects have been defined:
 
 ## Project Pipeline:
@@ -39,6 +42,8 @@ Responsible: Michiel
 Learning to detect a ball in a neural network requires lots of data. To increase the ease at which exemplar data can be produced we propose to put a virtual reality head-set on the robot, giving accurate depth and ground-truth values for learning algorithms.
 
 **Results:** the vive was found to produce an artificial "flashing" stimulus due to the screen refresh rate. A mobile phone with VR goggles only triggered events due to object motion. The VR headset was put on the robot and the ball tracking algorithm was used to have the robot trace the path of the virtual ball with its arm.
+
+![iCub in a virtual reality world](https://lh3.googleusercontent.com/kNgJoX5NuyB9kd1PbDEIZW6ghx-T9k9BSeSbioZDwLzFvHp-55oSWNJFgcI-UbKJ3BlztxJ-sPHZN1lHk-zCXwF1T7rRqWYVvVUV0An5JcfzaKo2Vn5ia_nWnqhx4AM0wayCrw)
 
 VIDEO
 
