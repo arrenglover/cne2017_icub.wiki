@@ -2,15 +2,22 @@ The neuromorphic iCub humanoid robot has the ability to move its eyes, head, nec
 
 The system overview includes the iCub YARP environment, which also can connect to the SpiNNaker boards for processing:
 
-Stereo ATIS cameras ------> Event-based Object Detection ------> Disparity & Depth Calculation ------> Arm Movement
+Stereo ATIS cameras ---> Event-based Object Detection ---> Disparity & Depth Calculation ---> Arm Movement
 
 The following sub-projects have been defined:
 
 ## Project Pipeline:
 
-Responsible: Arren, Enrico, Fernando, Chiara
+Responsible: Chiara, Arren, Enrico 
 
 Basic modules, or similar modules, exist to enable a basic system to be "quickly" developed. Once the modules are customised and connected a simple demo should be possible. Improvements from other sub-projects can then replace the detect methods to improve the robot performance.
+
+**Results:** the vArmTracing module was created and tested on the icub simulator and real robot. The module allows any AER input representing the location of the target and controls the arm to move to that position. Mono camera was used assuming the target is a fixed distance from the cameras. The particle filter ball tracking is used as a baseline to provide a target.
+
+VIDEO
+
+* TODO: add a stereo input to the module to compute depth correctly.
+* TODO: add a measurement of the error between target and arm location.
 
 ## Biological Attention on SpiNNaker
 
@@ -18,14 +25,34 @@ Responsible: Daniel, Matteo
 
 A gabor-filter approach to attention that runs on SpiNNaker has been made by Daniel. The detection method needs integration into the project pipeline and then testing.
 
-## Ball tracking on Spinnaker
+**Results:** the SpiNNaker attention module replaced the ball tracking module, integrating into the project pipeline without further modification. The filter was tuned to a 'vertical' stimulus allowing the robot to track a non-ball object. The SpiNNaker requires some 'energy integration' and the output of the target position is sporadic.
 
-Responsible: Arren, Enrico
+VIDEO
 
-A particle-filter ball tracking algorithm already exists and can be immediately inserted into the project pipeline. Running the algorithm on the SpiNNaker allows particles to be processed in parallel - increasing speed and performance.
+* TODO: a more consistent position signal
+* TODO: testing with various object types
 
 ## Virtual Reality Datasets + NN Learning
 
 Responsible: Michiel
 
 Learning to detect a ball in a neural network requires lots of data. To increase the ease at which exemplar data can be produced we propose to put a virtual reality head-set on the robot, giving accurate depth and ground-truth values for learning algorithms.
+
+**Results:** the vive was found to produce an artificial "flashing" stimulus due to the screen refresh rate. A mobile phone with VR goggles only triggered events due to object motion. The VR headset was put on the robot and the ball tracking algorithm was used to have the robot trace the path of the virtual ball with its arm.
+
+VIDEO
+
+* TODO: produce a variety of videos with different objects and motions, recorded the ATIS output.
+* TODO: use the data with the NN learning algorithms and chips.
+
+## Particle Filter on Spinnaker
+
+Responsible: Alan, Arren
+
+A particle-filter ball tracking algorithm already exists and can be immediately inserted into the project pipeline. Running the algorithm on the SpiNNaker allows particles to be processed in parallel - increasing speed and performance.
+
+**Results:** The layout of the graph was planned and developed to convert the CPU based algorithm to work on the distributed SpiNNaker platform. The data passing will be tested before testing the algorithm proper.
+
+* TODO: test and update the spinnlink to increase data throughput
+
+
