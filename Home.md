@@ -19,6 +19,7 @@ Basic modules, or similar modules, exist to enable a basic system to be "quickly
 
 [VIDEO](https://goo.gl/photos/rAafMnVnEXvR4Yr39)
 
+* TODO: faster arm motion
 * TODO: add a stereo input to the module to compute depth correctly.
 * TODO: add a measurement of the error between target and arm location.
 
