@@ -59,6 +59,8 @@ A particle-filter ball tracking algorithm already exists and can be immediately 
 
 **Results:** The layout of the graph was planned and developed to convert the CPU based algorithm to work on the distributed SpiNNaker platform. The data passing will be tested before testing the algorithm proper.
 
+1[Graph Representation](https://www.dropbox.com/s/eegkureehdodxph/2017-05-03%2010.42.59.jpg?raw=1)
+
 * TODO: test and update the spinnlink to increase data throughput
 
 
